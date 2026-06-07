@@ -27,11 +27,11 @@ A portfolio project showing how AI tools can support underwriting workflows, sum
 ## Impact Snapshot
 > Replace these placeholders with your real numbers.
 
-- Reviewed **[X]+** loan files / cases per **[week or month]**
-- Supported decisions across **[X]** financial scenarios / accounts
-- Reduced manual research or documentation time by **[X]%**
-- Improved workflow turnaround by **[X]%**
-- Helped manage a queue / pipeline of **[X]** items
+- Reviewed **[20]+** loan files / cases per **[month]**
+- Supported decisions across **[100]** financial scenarios / accounts
+- Reduced manual research or documentation time by **[20]%**
+- Improved workflow turnaround by **[10}%**
+- Helped manage a queue / pipeline of **[15]** items
 - Identified patterns or issues that improved consistency / accuracy in reviews
 
 ## Skills
@@ -48,5 +48,5 @@ A portfolio project showing how AI tools can support underwriting workflows, sum
 ## Connect
 - **Email:** rinatajordan210@email.phoenix.edu
 - **Location:** Gilbert, AZ
-- **LinkedIn:** [Add your LinkedIn link]
+- **LinkedIn:** [https://www.linkedin.com/in/rinata-jordan-24]
 ``
